@@ -9,7 +9,7 @@ export const portfolio = {
     linkedin: "https://www.linkedin.com/in/pratiyank/",
     x: "https://x.com/pratiyank",
     resume:
-      "https://docs.google.com/document/d/1SekTYka2ZZ8yFwD1VQaOsPNonYWoQrac/edit",
+      "https://docs.google.com/document/d/1gLV8Nr3dJ0ZY9Xo1cEZUXYcbRZYUQayly0H61GB_tFs/edit?usp=sharing",
   },
   projects: [
     {
