@@ -4,88 +4,42 @@
 
 @layer base {
   :root {
-    --radius: 0.5rem;
-    /* Warm yellow-white paper tone */
-    --background: #f8f2df;
-    --foreground: #1c1e1a;
-    --highlight: #eadfae;
-    --texture-opacity: 0.18;
+    --background: #ffffff;
+    --foreground: #111111;
+    --muted: #6b6b6b;
+    --rule: #d4d4d4;
   }
 
   .dark {
-    /* Charcoal with a whisper of green — not pitch black */
-    --background: #161917;
-    --foreground: #e6e9e3;
-    --highlight: #243024;
-    --texture-opacity: 0.1;
+    --background: #000000;
+    --foreground: #ededed;
+    --muted: #8f8f8f;
+    --rule: #3a3a3a;
   }
 
   html {
     color-scheme: light;
-    scroll-behavior: smooth;
   }
 
   html.dark {
     color-scheme: dark;
   }
 
-  @media (prefers-reduced-motion: reduce) {
-    html {
-      scroll-behavior: auto;
-    }
-  }
-
   body {
-    font-family: var(--font-newsreader), Georgia, serif;
     background-color: var(--background);
     color: var(--foreground);
-    position: relative;
-    overflow-x: hidden;
-  }
-
-  body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    z-index: -1;
-    opacity: var(--texture-opacity);
-    background-image:
-      radial-gradient(circle at 24% 28%, rgba(110, 95, 55, 0.17) 0 0.8px, transparent 1px),
-      radial-gradient(circle at 76% 74%, rgba(90, 80, 45, 0.14) 0 0.7px, transparent 0.9px),
-      radial-gradient(circle at 42% 62%, rgba(70, 62, 38, 0.12) 0 0.7px, transparent 0.95px);
-    background-size: 9px 9px, 11px 11px, 13px 13px;
   }
 }
 
-/* View Transitions API: circular reveal for theme (see MDN / Chrome docs) */
-@supports (view-transition-name: none) {
-  ::view-transition-group(root) {
-    animation-duration: 0.55s;
-    animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
-  }
-
-  ::view-transition-old(root),
-  ::view-transition-new(root) {
-    mix-blend-mode: normal;
-  }
-
-  ::view-transition-old(root) {
-    z-index: 1;
-    animation: none;
-  }
-
-  ::view-transition-new(root) {
-    z-index: 2;
-    animation: vt-theme-circle 0.55s cubic-bezier(0.4, 0, 0.2, 1) both;
-  }
-}
-
-@keyframes vt-theme-circle {
-  from {
-    clip-path: circle(0px at var(--vt-x, 50%) var(--vt-y, 50%));
-  }
-  to {
-    clip-path: circle(150vmax at var(--vt-x, 50%) var(--vt-y, 50%));
+@layer components {
+  /*
+   * The single text column, centred on the page.
+   * Wide screens: 50% wide, leaving a 25% margin on each side.
+   * Narrower screens: holds at 34rem so lines stay readable, then
+   * falls back to the full width minus a small gutter on phones.
+   */
+  .column {
+    width: min(100% - 3rem, max(50%, 34rem));
+    margin-inline: auto;
   }
 }

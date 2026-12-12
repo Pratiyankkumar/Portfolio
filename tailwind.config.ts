@@ -12,15 +12,19 @@ export default {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
-        highlight: "var(--highlight)",
+        muted: "var(--muted)",
+        rule: "var(--rule)",
       },
       fontFamily: {
-        sans: ["var(--font-newsreader)", "Georgia", "serif"],
-      },
-      borderRadius: {
-        lg: "var(--radius)",
-        md: "calc(var(--radius) - 2px)",
-        sm: "calc(var(--radius) - 4px)",
+        sans: [
+          "var(--font-geist-sans)",
+          "ui-sans-serif",
+          "system-ui",
+          "-apple-system",
+          "Helvetica Neue",
+          "Arial",
+          "sans-serif",
+        ],
       },
       screens: {
         bp1: "1230px",
