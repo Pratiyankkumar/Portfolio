@@ -13,6 +13,13 @@ export const portfolio = {
   },
   projects: [
     {
+      name: "EditPDF",
+      description:
+        "A free, open-source PDF editor that runs entirely in your browser. Edit the text already on the page, add text and images, and your file never leaves your device.",
+      live: "https://editpdf.website/",
+      github: "https://github.com/Pratiyankkumar/EditPDF",
+    },
+    {
       name: "Frontend Forge",
       description:
         "A platform inspired by greatfrontend where devs can practice their frontend skills.",
@@ -26,56 +33,99 @@ export const portfolio = {
       live: "https://npmjs.com/package/@pratiyank/create-express-app",
       github: "https://github.com/Pratiyankkumar/create-express-app",
     },
-    {
-      name: "AI Educational Video Generator",
-      description:
-        "A tool that generates educational videos from text prompts using AI.",
-      live: "https://testing-theta-eosin.vercel.app/",
-    },
   ],
   experience: [
     {
-      company: "VideoTutor",
-      url: "https://videotutor.io",
-      role: "Software Engineer",
-      period: "May 2026 - Present",
+      company: "Cubbie AI",
+      url: "https://cubbie.ai/",
+      roles: [
+        { title: "Software Engineer", period: "October 2026 - Present" },
+      ],
+      summary:
+        "Started on the frontend of the Chrome extension and web app. Now working on the agent behind Cubbie, an AI school assistant students text, and building regression tests for it.",
     },
     {
       company: "VideoTutor",
       url: "https://videotutor.io",
-      role: "Software Engineer Intern",
-      period: "April 2025 - May 2026 (1 Year and 2 Months)",
+      roles: [
+        {
+          title: "Software Engineer",
+          period: "May 2026 - October 2026 (6 Months)",
+        },
+        {
+          title: "Software Engineer Intern",
+          period: "April 2025 - May 2026 (1 Year and 2 Months)",
+        },
+      ],
+      summary:
+        "Worked on the original Python pipeline for explainer videos, then the TypeScript animation framework we moved to and the AI agent that drives it. Adapted the PGDP geometry-parsing model, deployed it on Modal and wired it into the pipeline.",
     },
     {
       company: "Nspira",
       url: "https://www.nspira.in/",
-      role: "Backend Developer",
-      period: "August 2025 - March 2026 (7 Months)",
+      roles: [
+        {
+          title: "Backend Developer",
+          period: "August 2025 - March 2026 (7 Months)",
+        },
+      ],
+      summary:
+        "Built a RAG chatbot that talks to customers and captures leads, and an embeddings pipeline that groups 100k+ call transcripts by issue to show which problems customers hit most and how often.",
     },
   ],
+  // Merged pull requests only. `proof` links to the PRs themselves.
   contributions: [
-    { name: "OpenCut", url: "https://github.com/OpenCut-app/OpenCut" },
-    { name: "Better Auth", url: "https://github.com/better-auth/better-auth" },
-    { name: "Supermemory", url: "https://github.com/supermemoryai/supermemory" },
-    { name: "Zero", url: "https://github.com/Mail-0/Zero" },
-    { name: "Magic UI", url: "https://github.com/magicuidesign/magicui" },
+    {
+      name: "OpenCut",
+      url: "https://github.com/OpenCut-app/OpenCut",
+      proof: {
+        label: "6 merged PRs",
+        url: "https://github.com/OpenCut-app/OpenCut/pulls?q=is%3Apr+author%3APratiyankkumar+is%3Amerged",
+      },
+      summary:
+        "Open-source video editor. Added multi-select and bulk delete for projects, text styling and opacity controls, and tab tooltips, and fixed context menu and playhead layering bugs in the timeline.",
+    },
+    {
+      name: "Magic UI",
+      url: "https://github.com/magicuidesign/magicui",
+      proof: {
+        label: "PR #543",
+        url: "https://github.com/magicuidesign/magicui/pull/543",
+      },
+      summary:
+        "Wrote the Highlighter component, which is now part of the library.",
+    },
+    {
+      name: "Supermemory",
+      url: "https://github.com/supermemoryai/supermemory",
+      proof: {
+        label: "PR #347",
+        url: "https://github.com/supermemoryai/supermemory/pull/347",
+      },
+      summary: "Fixed overflowing content in the add-memory dialog.",
+    },
+    {
+      name: "Better Auth",
+      url: "https://github.com/better-auth/better-auth",
+      proof: {
+        label: "PR #1321",
+        url: "https://github.com/better-auth/better-auth/pull/1321",
+      },
+      summary: "Fixed React prop warnings in the docs code editor.",
+    },
+    {
+      name: "Zero",
+      url: "https://github.com/Mail-0/Zero",
+      proof: {
+        label: "PR #1324",
+        url: "https://github.com/Mail-0/Zero/pull/1324",
+      },
+      summary: "Fixed light-mode border colours in the pricing dialog.",
+    },
   ],
   tech: {
-    languages: ["JavaScript", "TypeScript", "Python"],
-    frameworks: [
-      "React.js",
-      "Next.js",
-      "Express.js",
-      "FastAPI",
-      "Node.js",
-      "Jest",
-    ],
-    tools: ["GitHub", "Docker", "VS Code", "Postman", "Supabase"],
-    ui: ["Tailwind CSS", "Shadcn UI"],
-    databases: ["MongoDB", "PostgreSQL"],
-    orms: ["Mongoose", "Prisma"],
-    deployment: ["Vercel", "Render", "Modal"],
-    other: ["NumPy", "Manim"],
+    mostly: ["TypeScript", "React", "Next.js", "Tailwind CSS", "Node.js"],
+    also: ["Python", "FastAPI", "PostgreSQL", "Prisma", "Docker", "Modal"],
   },
 } as const;
 

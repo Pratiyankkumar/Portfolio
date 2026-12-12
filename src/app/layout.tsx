@@ -1,14 +1,8 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { Newsreader } from "next/font/google";
+import { GeistSans } from "geist/font/sans";
 import { portfolio } from "@/data/portfolio";
-import { ThemeToggle } from "@/components/theme-toggle";
 import "./globals.css";
-
-const newsreader = Newsreader({
-  variable: "--font-newsreader",
-  subsets: ["latin"],
-});
 
 export const metadata: Metadata = {
   title: `${portfolio.name} · Portfolio`,
@@ -35,10 +29,9 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${newsreader.variable} min-h-screen bg-background font-sans text-foreground antialiased`}
+        className={`${GeistSans.variable} min-h-screen bg-background font-sans text-foreground antialiased`}
       >
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
-        <ThemeToggle />
         {children}
       </body>
     </html>
