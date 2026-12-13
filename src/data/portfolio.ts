@@ -9,7 +9,7 @@ export const portfolio = {
     linkedin: "https://www.linkedin.com/in/pratiyank/",
     x: "https://x.com/pratiyank",
     resume:
-      "https://docs.google.com/document/d/1gLV8Nr3dJ0ZY9Xo1cEZUXYcbRZYUQayly0H61GB_tFs/edit?usp=sharing",
+      "https://docs.google.com/document/d/1-oTbHGl8RgCik1ZWTgqm_9IyDOzj2JhbGRmPKcEXaac/edit?usp=sharing",
   },
   projects: [
     {
@@ -58,14 +58,14 @@ export const portfolio = {
         },
       ],
       summary:
-        "Worked on the original Python pipeline for explainer videos, then the TypeScript animation framework we moved to and the AI agent that drives it. Adapted the PGDP geometry-parsing model, deployed it on Modal and wired it into the pipeline.",
+        "Helped cut render time on the original Python (Manim) pipeline by 30% with parallel scene rendering. Then worked on the in-house TypeScript animation framework that replaced it, which renders videos live with no wait, and the AI agent that drives it. Adapted the PGDP geometry-parsing model, deployed it on Modal and wired it into the pipeline.",
     },
     {
       company: "Nspira",
       url: "https://www.nspira.in/",
       roles: [
         {
-          title: "Backend Developer",
+          title: "Backend Developer (Part-time)",
           period: "August 2025 - March 2026 (7 Months)",
         },
       ],
@@ -125,6 +125,7 @@ export const portfolio = {
   ],
   tech: {
     mostly: ["TypeScript", "React", "Next.js", "Tailwind CSS", "Node.js"],
+    ai: ["LLM agents", "RAG", "embeddings"],
     also: ["Python", "FastAPI", "PostgreSQL", "Prisma", "Docker", "Modal"],
   },
 } as const;
