@@ -4,6 +4,7 @@ import { ThemeToggle } from "@/components/theme-toggle";
 
 const techLabels: Record<keyof typeof portfolio.tech, string> = {
   mostly: "Mostly",
+  ai: "AI",
   also: "Also",
 };
 
